@@ -17,9 +17,9 @@ export function webManifest() {
   }));
   return {
     id: "/",
-    name: "Rakazo",
-    short_name: "Rakazo",
-    description: "Your team of always-on agents.",
+    name: "Cybrid Agentic",
+    short_name: "Cybrid",
+    description: "Your team of always-on CyBots.",
     start_url: "/",
     scope: "/",
     display: "standalone",
